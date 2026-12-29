@@ -174,6 +174,7 @@ const MAESTROS = [
 ];
 
 // Cuadrante de patios (recreo). Quien no aparezca aquí verá "-" (libre) en el recreo.
+// Celia y Maribel vigilan el patio de Infantil todos los días (lo piden ellas), aunque en el horario oficial de Celia solo salga el lunes y el miércoles.
 // Un objeto por día (L a V): "tipo de patio": [maestros]. Los nombres deben coincidir con los de MAESTROS.
 const PATIO = [
   {"Patio 1º-3º":["Susi","José"], "Patio 4º-6º":["Paula","Inma"], "Patio Infantil":["Celia","Maribel"]},                       // Lunes
@@ -224,9 +225,9 @@ const BIBLIOTECA = {
   franjas: [
     {hora:"9:00 – 10:00", tramos:[0], dias:[
       [],
-      [["9:10 – 9:30","2º Primaria"],["9:30 – 9:50","3º Primaria"]],
+      [["9:10 – 9:30","2º Primaria"],["9:30 – 9:50","5º Primaria"]],
       [],
-      [["9:10 – 9:30","4º Primaria"],["9:30 – 9:50","5º Primaria"]],
+      [["9:10 – 9:30","4º Primaria"],["9:30 – 9:50","3º Primaria"]],
       []]},
     {hora:"13:00 – 14:00", tramos:[5,6], dias:[
       [["13:00 – 13:20","Infantil 4 años"],["13:20 – 13:40","6º Primaria"]],
